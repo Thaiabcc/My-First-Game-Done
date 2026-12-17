@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8b8b2203e5e77d438590b463ce83b6d, type: 3}
+  m_Name: PlayerConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Rulebreaker.Data.PlayerConfig
+  _moveSpeed: 8
+  _groundAcceleration: 70
+  _groundDeceleration: 65
+  _airAcceleration: 45
+  _airDeceleration: 30
+  _maxFallSpeed: 18
+  _maxSlopeAngle: 50
+  _downhillRunMultiplier: 1.15
+  _uphillRunMultiplier: 0.85
+  _jumpVelocity: 14.5
+  _coyoteTime: 0.1
+  _jumpBufferTime: 0.13
+  _actionBufferTime: 0.18
+  _jumpCutMultiplier: 0.45
+  _slideSpeed: 13.5
+  _slideDuration: 0.28
+  _slideCooldown: 0.35
+  _slideIFrameDuration: 0.2
+  _slideAttackCancelStart: 0.1
+  _maxAirSlides: 1
+  _slopeBoostMultiplier: 1.25
+  _uphillSlideMultiplier: 0.88
+  _slideSquashScale: {x: 1.3, y: 0.7}
+  _jumpStretchScale: {x: 0.8, y: 1.25}
+  _landSquashScale: {x: 1.22, y: 0.78}
+  _visualScaleRecoverSpeed: 14
+  _attackDuration: 0.22
+  _attackActiveStart: 0.05
+  _attackActiveEnd: 0.12
+  _attackCancelStart: 0.12
+  _attackCooldown: 0.28
+  _attackDamage: 1
+  _hitstopDuration: 0.04

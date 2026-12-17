@@ -1,10 +1,10 @@
 # Kế hoạch Prototype 14 Ngày
 
 ## Giai đoạn 1: Khóa cứng Game Feel (Ngày 1 - 4)
-- [ ] Ngày 1: Dựng scene `01_Gym_Feel` (sàn phẳng, 1 dốc nghiêng, vài bục cao thấp, 1 tường).
-- [ ] Ngày 2: Tạo `PlayerController` + States cơ bản (`Idle`, `Run`, `Jump`) có Coyote Time (~0.1s), Jump Buffering (~0.12s), cắt độ cao nhảy khi thả nút sớm.
-- [ ] Ngày 3: Tạo `SlideRollState` (giữ đà qua dốc, i-frame ngắn, squash & stretch bằng code, particle bụi pixel).
-- [ ] Ngày 4: Nối Animator chuyển cảnh + đòn chém thường (`AttackState`) có Hitstop (~0.04s).
+- [x] Ngày 1: Dựng scene `01_Gym_Feel` (sàn phẳng, 1 dốc nghiêng, vài bục cao thấp, 1 tường).
+- [x] Ngày 2: Tạo `PlayerController` + States cơ bản (`Idle`, `Run`, `Jump`) có Coyote Time (~0.1s), Jump Buffering (~0.12s), cắt độ cao nhảy khi thả nút sớm.
+- [x] Ngày 3: Tạo `SlideRollState` (giữ đà qua dốc, i-frame ngắn, squash & stretch bằng code, particle bụi pixel).
+- [x] Ngày 4: Nối Animator chuyển cảnh + đòn chém thường (`AttackState`) có Hitstop (~0.04s).
 
 ## Giai đoạn 2: Trục liên kết & Time Freeze (Ngày 5 - 8)
 - [ ] Ngày 5: Tạo `GameTime.cs` (`WorldScale`), `ITimeFreezable`, `IDamageable`, `KineticManager` (tích/tiêu Nhịp).
